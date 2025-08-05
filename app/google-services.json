@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "278298483327",
+    "project_id": "instacopy-47c9d",
+    "storage_bucket": "instacopy-47c9d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:278298483327:android:852895b5cb423e16223d4a",
+        "android_client_info": {
+          "package_name": "com.prashant.insta_copy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWi0hknI7hnCCE0LftlRtkIeMCBYBI70w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
